@@ -1,0 +1,27 @@
+# Data (too large for GitHub)
+Data/
+
+# Outputs
+Scripts/outputs/
+Scripts/*.gv
+Scripts/*.gv.png
+Scripts/custom_cnn_architecture
+Scripts/CustomCNN.gv
+
+# Kaggle notebook (separate project)
+cxr-customcnn_Kaggle.ipynb
+
+# PowerPoint and Word docs
+*.pptx
+*.docx
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
